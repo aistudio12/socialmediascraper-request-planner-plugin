@@ -1,0 +1,19 @@
+{
+  "name": "socialmediascraper-request-planner",
+  "version": "1.0.0",
+  "description": "Plan a validated social-data request without fetching paid data.",
+  "author": {
+    "name": "Rui Hua",
+    "email": "rhua4070@gmail.com"
+  },
+  "homepage": "https://socialmediascraper.org/",
+  "repository": "https://github.com/aistudio12/socialmediascraper-request-planner-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "social-data",
+    "request-planning"
+  ],
+  "commands": [],
+  "skills": "./skills/"
+}
